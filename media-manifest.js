@@ -292,7 +292,7 @@ window.__MEDIA_MANIFEST__ = {
       "width": 1920,
       "height": 1080,
       "sources": {
-        "mp4": "/images/Jack-3.0-bento-loop.mp4"
+        "mp4": "/images/Jack%203.0%20bento%20loop.mp4"
       }
     },
     "questionable-video": {
