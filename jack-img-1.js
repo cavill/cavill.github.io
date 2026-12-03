@@ -1,1 +1,1 @@
-PLACEHOLDER
+window.__JACK_IMG__ = "data:image/webp;base64,UklGRiQ2AABXRUJQVlA4IBg2AADQ2QCdASrgAQ4BPm0ylUikIqGiI9Ea+IANiWdu16msu1a+i//+l9N/9Hikfzc7mnDZtck/+N6A";
