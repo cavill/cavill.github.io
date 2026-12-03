@@ -19,14 +19,11 @@
     <meta name="twitter:title" content="Tom Cavill is a product designer in London">
     <meta name="twitter:description" content="Software product designer. Previously led design at Meta; co-founded Bricklane.">
     <meta name="twitter:image" content="https://tomcavill.com/images/ogmeta.png">
-
     <link rel="stylesheet" type="text/css" href="styles.css">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
     <link rel="icon" href="/favicon.ico" sizes="any">
-
     <script src="/media-manifest.js" defer></script>
     <script src="/script.js" defer></script>
-    
   </head>
   <body>
     <div class="container">
@@ -57,7 +54,6 @@
         </main>
       </article>
     </div>
-    
     <div class="images" id="portfolio">
       <section class="image-section">
         <div class="caption">
@@ -65,12 +61,12 @@
           <p>Jack, by Jack &amp; Jill, is the AI agent for your career — helping over 500,000 professionals globally. I redesigned Jack from the ground up to be sharper, less cluttered, and to work in sync with wherever those professionals are in their career.</p>
         </div>
         <div class="image-container">
-          <img data-media="Jack-3.0-bento" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" sizes="(max-width: 785px) calc(100vw - 40px), 66.666vw" width="3840" height="2160" loading="lazy" decoding="async" alt="Jack by Jack &amp; Jill — AI career agent interface">
-          <noscript><img src="/images/Jack-3.0-bento.png" width="3840" height="2160" alt="Jack by Jack &amp; Jill — AI career agent interface"></noscript>
+          <img src="/images/generated/Jack-3.0-bento-1920.webp" srcset="/images/generated/Jack-3.0-bento-480.webp 480w, /images/generated/Jack-3.0-bento-768.webp 768w, /images/generated/Jack-3.0-bento-1024.webp 1024w, /images/generated/Jack-3.0-bento-1440.webp 1440w, /images/generated/Jack-3.0-bento-1920.webp 1920w" sizes="(max-width: 785px) calc(100vw - 40px), 66.666vw" width="3840" height="2160" loading="lazy" decoding="async" alt="Jack by Jack &amp; Jill — AI career agent interface">
         </div>
       </section>
-      <!-- remaining portfolio sections loaded from portfolio-rest.html -->
-      <div id="portfolio-rest-mount"></div>
+      <div id="pr-mount-0"></div>
+      <div id="pr-mount-1"></div>
+      <div id="pr-mount-2"></div>
     </div>
     <div class="container">
       <article>
@@ -92,10 +88,14 @@
       </article>
     </div>
     <script>
-    fetch('/portfolio-rest.html').then(r=>r.text()).then(html=>{
-      var m=document.getElementById('portfolio-rest-mount');
-      if(m){m.outerHTML=html;}
-    }).catch(e=>console.error(e));
+    (function(){
+      ['/pr-0.html','/pr-1.html','/pr-2.html'].forEach(function(src, i){
+        fetch(src).then(function(r){ return r.text(); }).then(function(html){
+          var m = document.getElementById('pr-mount-' + i);
+          if (m) m.outerHTML = html;
+        }).catch(function(e){ console.error(src, e); });
+      });
+    })();
     </script>
   </body>
 </html>
