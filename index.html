@@ -45,7 +45,6 @@
               <ul>
                 <li><a href="/#portfolio" class="down">Portfolio</a></li>
                 <li><a href="https://linkedin.com/in/cavill">LinkedIn</a></li>
-                <!--<li><a href="https://instagram.com/tomcavill">IG</a> / <a href="https://twitter.com/tomcavill">X</a></li>-->
                 <li><a href="mailto:tomcavill+dotcom@gmail.com">Email</a></li>
                 <li><a href="/cv.pdf">CV</a></li>
               </ul>
@@ -54,22 +53,49 @@
         </header>
         <main>
           <p>Founding designer at Jack & Jill</p>
-
           <p class="m0">Previously led design at Meta and various startups; co-founded <a href="https://bricklane.com/">Bricklane</a></p>
         </main>
       </article>
-    </div><!-- end .container -->
+    </div>
     
-    <!-- New sections with images and captions -->
     <div class="images" id="portfolio">
       <section class="image-section">
         <div class="caption">
           <h3>Jack</h3>
-          <p>Jack, by Jack & Jill, is the AI agent for your career — helping over 500,000 professionals globally. I redesigned Jack from the ground up to be sharper, less cluttered, and to work in sync with wherever those professionals are in their career.</p>
+          <p>Jack, by Jack &amp; Jill, is the AI agent for your career — helping over 500,000 professionals globally. I redesigned Jack from the ground up to be sharper, less cluttered, and to work in sync with wherever those professionals are in their career.</p>
         </div>
         <div class="image-container">
-          <img data-media="Jack-3.0-bento" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" sizes="(max-width: 785px) calc(100vw - 40px), 66.666vw" width="3840" height="2160" loading="lazy" decoding="async" alt="Jack by Jack & Jill — AI career agent interface">
-          <noscript><img src="/images/Jack-3.0-bento.png" width="3840" height="2160" alt="Jack by Jack & Jill — AI career agent interface"></noscript>
+          <img data-media="Jack-3.0-bento" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" sizes="(max-width: 785px) calc(100vw - 40px), 66.666vw" width="3840" height="2160" loading="lazy" decoding="async" alt="Jack by Jack &amp; Jill — AI career agent interface">
+          <noscript><img src="/images/Jack-3.0-bento.png" width="3840" height="2160" alt="Jack by Jack &amp; Jill — AI career agent interface"></noscript>
         </div>
       </section>
-
+      <!-- remaining portfolio sections loaded from portfolio-rest.html -->
+      <div id="portfolio-rest-mount"></div>
+    </div>
+    <div class="container">
+      <article>
+        <header>
+          <div class="header-column">
+            <h2>tysm</h2>
+          </div>
+          <div class="header-column">
+            <aside>
+              <ul>
+                <li><a href="/#" class="up">Back to top</a></li>
+                <li><a href="https://linkedin.com/in/cavill">LinkedIn</a></li>
+                <li><a href="mailto:tomcavill+dotcom@gmail.com">Email</a></li>
+                <li><a href="/cv.pdf">CV</a></li>
+              </ul>
+            </aside>
+          </div>
+        </header>
+      </article>
+    </div>
+    <script>
+    fetch('/portfolio-rest.html').then(r=>r.text()).then(html=>{
+      var m=document.getElementById('portfolio-rest-mount');
+      if(m){m.outerHTML=html;}
+    }).catch(e=>console.error(e));
+    </script>
+  </body>
+</html>
