@@ -288,6 +288,13 @@ window.__MEDIA_MANIFEST__ = {
     }
   },
   "videos": {
+    "jack-3.0-bento": {
+      "width": 1920,
+      "height": 1080,
+      "sources": {
+        "mp4": "/images/Jack-3.0-bento-loop.mp4"
+      }
+    },
     "questionable-video": {
       "width": 1920,
       "height": 1080,
