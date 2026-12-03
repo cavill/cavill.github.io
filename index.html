@@ -12,13 +12,6 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tomcavill.com/">
     <meta property="og:image" content="https://tomcavill.com/images/ogmeta.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1240">
-    <meta property="og:image:height" content="700">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tom Cavill is a product designer in London">
-    <meta name="twitter:description" content="Software product designer. Previously led design at Meta; co-founded Bricklane.">
-    <meta name="twitter:image" content="https://tomcavill.com/images/ogmeta.png">
     <link rel="stylesheet" type="text/css" href="styles.css">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
     <link rel="icon" href="/favicon.ico" sizes="any">
@@ -67,13 +60,12 @@
       <div id="pr-mount-0"></div>
       <div id="pr-mount-1"></div>
       <div id="pr-mount-2"></div>
+      <div id="pr-mount-3"></div>
     </div>
     <div class="container">
       <article>
         <header>
-          <div class="header-column">
-            <h2>tysm</h2>
-          </div>
+          <div class="header-column"><h2>tysm</h2></div>
           <div class="header-column">
             <aside>
               <ul>
@@ -89,11 +81,11 @@
     </div>
     <script>
     (function(){
-      ['/pr-0.html','/pr-1.html','/pr-2.html'].forEach(function(src, i){
-        fetch(src).then(function(r){ return r.text(); }).then(function(html){
+      [0,1,2,3].forEach(function(i){
+        fetch('/pr-' + i + '.html').then(function(r){ return r.text(); }).then(function(html){
           var m = document.getElementById('pr-mount-' + i);
           if (m) m.outerHTML = html;
-        }).catch(function(e){ console.error(src, e); });
+        }).catch(function(e){ console.error(e); });
       });
     })();
     </script>
