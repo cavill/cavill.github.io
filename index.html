@@ -17,8 +17,6 @@
     <link rel="icon" href="/favicon.ico" sizes="any">
     <script src="/media-manifest.js" defer></script>
     <script src="/script.js" defer></script>
-    <script src="/jack-img-1.js"></script>
-    <script src="/jack-img-2.js"></script>
   </head>
   <body>
     <div class="container">
@@ -53,10 +51,11 @@
       <section class="image-section">
         <div class="caption">
           <h3>Jack</h3>
-          <p>Jack, by Jack &amp; Jill, is the AI agent for your career — helping over 500,000 professionals globally. I redesigned Jack from the ground up to be sharper, less cluttered, and to work in sync with wherever those professionals are in their career.</p>
+          <p>Jack, by Jack & Jill, is the AI agent for your career — helping over 500,000 professionals globally. I redesigned Jack from the ground up to be sharper, less cluttered, and to work in sync with wherever those professionals are in their career.</p>
         </div>
         <div class="image-container">
-          <img id="jack-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" width="3840" height="2160" loading="lazy" decoding="async" alt="Jack by Jack &amp; Jill — AI career agent interface">
+          <img data-media="Jack-3.0-bento" src="DATA_URI_HERE" sizes="(max-width: 785px) calc(100vw - 40px), 66.666vw" width="3840" height="2160" loading="lazy" decoding="async" alt="Jack by Jack & Jill — AI career agent interface">
+          <noscript><img src="/images/Jack-3.0-bento.jpg" width="3840" height="2160" alt="Jack by Jack & Jill — AI career agent interface"></noscript>
         </div>
       </section>
       <div id="pr-mount-0"></div>
@@ -89,8 +88,6 @@
           if (m) m.outerHTML = html;
         }).catch(function(e){ console.error(e); });
       });
-      var img = document.getElementById('jack-img');
-      if (img && window.__JACK_IMG__) img.src = window.__JACK_IMG__;
     })();
     </script>
   </body>
